@@ -1,8 +1,8 @@
 {
   "name": "readyroom",
   "displayName": "Ready Room",
-  "version": "3.0.1",
-  "description": "Ready Room in Claude Code: the Ready Room connector (sign in, or a personal agent key) and the ready-logic skill your agent uses to map your workflows into room templates, propose changes for your OK, and work jobs and report runs as a personal connected agent.",
+  "version": "3.0.3",
+  "description": "Ready Room in Claude Code: the Ready Room connector (sign in, or a personal agent key) and the ready-logic skill your agent uses to convert skills and workflows into playbooks, propose changes for your OK, and work jobs and report runs as a personal connected agent.",
   "author": {
     "name": "Swabbie"
   }
