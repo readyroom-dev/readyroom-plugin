@@ -37,5 +37,5 @@ To check an intent package's format on your computer, run
 `npx @readyroom/ready validate .` from the repository root (see
 [`@readyroom/ready`](https://www.npmjs.com/package/@readyroom/ready)).
 
-Version 3.0.5. This repository is generated from Ready Room;
+Version 3.0.6. This repository is generated from Ready Room;
 changes made here are overwritten.
