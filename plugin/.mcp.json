@@ -2,7 +2,7 @@
   "mcpServers": {
     "readyroom": {
       "type": "http",
-      "url": "https://mcp.runreadyroom.com/mcp"
+      "url": "https://mcp.readyroom.dev/mcp"
     }
   }
 }

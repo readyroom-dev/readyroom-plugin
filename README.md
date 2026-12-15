@@ -1,8 +1,8 @@
 # Ready Room plugin for Claude Code
 
-Adds [Ready Room](https://runreadyroom.com) to Claude Code:
+Adds [Ready Room](https://readyroom.dev) to Claude Code:
 
-- **The Ready Room connector**, at `https://mcp.runreadyroom.com/mcp`. Your agent uses it to read and propose Ready Logic (RL) in playbooks, work jobs, escalate questions, hand work along mapped routes, and report runs. It connects once to your personal account, and works the same with an editing agent or a job agent.
+- **The Ready Room connector**, at `https://mcp.readyroom.dev/mcp`. Your agent uses it to read and propose Ready Logic (RL) in playbooks, work jobs, escalate questions, hand work along mapped routes, and report runs. It connects once to your personal account, and works the same with an editing agent or a job agent.
 - **The `ready-logic` skill (Ready Standard 9)**: teaches agents to convert existing skills into playbooks, edit workflows, answer questions and coordinate jobs.
 
 ## Install
@@ -20,7 +20,7 @@ the app you expect, and choose **Approve**. If Claude Code lists the server as
 needing sign-in, run `/mcp`, choose **readyroom**, and sign in from there.
 
 When editing approval is pending, match the session code in the Agent Status card or Ready Room Notifications and approve that session. See
-[Getting started](https://runreadyroom.com/docs/getting-started).
+[Getting started](https://readyroom.dev/docs/getting-started).
 
 ## Convert a skill
 
@@ -31,7 +31,7 @@ Give your agent the skill folder or its source link and name the destination org
 ## Claude on the web or the desktop app
 
 You don't need this plugin there. Add a custom connector with the same
-address, `https://mcp.runreadyroom.com/mcp`, then sign in and approve.
+address, `https://mcp.readyroom.dev/mcp`, then sign in and approve.
 
 To check an intent package's format on your computer, run
 `npx @readyroom/ready validate .` from the repository root (see
