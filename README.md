@@ -10,7 +10,7 @@ Adds [Ready Room](https://readyroom.dev) to Claude Code, giving your agent a vis
 In Claude Code:
 
 ```
-/plugin marketplace add swabbieeth/readyroom-plugin
+/plugin marketplace add readyroom-dev/readyroom-plugin
 /plugin install readyroom@readyroom
 ```
 
