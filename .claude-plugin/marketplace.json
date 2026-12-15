@@ -2,7 +2,7 @@
   "name": "readyroom",
   "description": "The Ready Room plugin for Claude Code.",
   "owner": {
-    "name": "Swabbie"
+    "name": "Ready Room"
   },
   "plugins": [
     {
